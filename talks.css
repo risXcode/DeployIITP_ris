@@ -1,0 +1,13 @@
+html{
+        background-color:rgb(240, 210, 166);
+}
+.head{
+    font-size: 70px;
+    font-weight: 1000;
+    height: 75px;
+    box-shadow: 0 2px 6px rgb(199, 125, 15);
+}
+.content{
+    font-size: 25px;
+    font-weight: 500;
+}
